@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 164 118" aria-hidden="true" class="shark">
+<g fill="#fff" opacity=".79"><circle cx="26" cy="31" r="4"/><circle cx="37" cy="17" r="2.5"/><circle cx="139" cy="34" r="3.5"/><path d="M16 55h12m-6-6v12M114 18h12m-6-6v12" stroke="#fff" stroke-width="3" stroke-linecap="round"/></g>
+<ellipse cx="82" cy="100" rx="61" ry="7" fill="#e4ad31" opacity=".42"/>
+<g stroke="#192f44" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path fill="#80cdf8" d="M26 80Q12 48 68 37Q76 23 91 13Q97 10 96 18L93 37Q116 42 126 62Q139 65 144 50Q153 58 146 72Q152 80 147 91Q136 81 123 83Q97 104 49 94Q31 91 26 80Z"/>
+<path fill="#fffcf2" stroke="none" d="M25 72Q67 56 100 92Q61 99 37 87Q27 83 25 72"/>
+<path fill="#192f44" d="M38 73Q51 79 65 69Q53 95 38 73Z"/>
+<path fill="white" stroke="none" d="M45 75l5 5 4-5 4 2 3-5"/>
+<circle cx="51" cy="56" r="4.7" fill="#192f44"/><circle cx="50" cy="54" r="1.8" fill="white" stroke="none"/>
+<ellipse cx="62" cy="64" rx="6" ry="3" fill="#ff9792" stroke="none"/>
+<path d="M92 54l-3 8m11-6-3 8M73 80q3 11 18 18 6 3 5-4l-4-14" fill="#80cdf8"/>
+</g></svg>
